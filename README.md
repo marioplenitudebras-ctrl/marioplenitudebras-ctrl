@@ -45,6 +45,8 @@ Automação de atendimento para um negócio de estética.
 
 ## 🛠️ Habilidades
 
+Nível básico em todas as linguagens e frameworks abaixo: aprendo construindo projetos reais, com desenvolvimento assistido por IA.
+
 | Área | Ferramentas |
 |---|---|
 | Linguagens | Python · SQL · TypeScript · JavaScript · HTML/CSS |
