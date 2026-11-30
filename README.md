@@ -2,7 +2,9 @@
 
 **Desenvolvedor Júnior · Automação com IA · Python · SQL · n8n**
 
-📍 São Paulo, SP · disponível para vagas remotas, híbridas ou presenciais, e para freelance
+📍 Dublin, Irlanda · part-time na Irlanda (Stamp 2), remoto para o Brasil e freelance
+
+*Junior developer based in Dublin · AI automation, Python, SQL, n8n · open to part-time roles in Ireland and remote work*
 
 Construo sistemas web e automações que já estão em uso por clientes reais. Trabalho
 com desenvolvimento assistido por IA: eu defino o problema, desenho a solução,
